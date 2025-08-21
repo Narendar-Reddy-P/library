@@ -1,0 +1,86 @@
+html,body{
+   padding: 0;
+   margin: 0;
+   background-color: burlywood;
+   min-width: 100vw;
+   min-height: 100vh;
+   /* justify-content: center; */
+   /* align-items: center; */
+}
+.rack{
+   display: grid;
+   min-height: 90vh;
+   min-width: 90vw;
+   padding: 4rem;
+   background-color: burlywood;
+   grid-template-columns: repeat(auto-fit,12.5rem);
+   grid-auto-rows:18.75rem;
+   grid-auto-columns:12.5rem;
+   grid-template-rows: 18.5rem;
+   row-gap: 2rem;
+   column-gap:2rem;
+   overflow: auto;
+}
+
+.book{
+   display: flex;
+   flex-direction: column;
+   justify-content: space-evenly;
+   align-items: center;
+   height: 18.75rem;
+   width: 12.5rem;
+   background-image:linear-gradient(to left,red 50%, blue 30%,blue);
+}
+
+.bookTitle{
+   background-color: white;
+   font-family: "Garamond","Baskerville","Georgia";
+   font-size: 2rem;
+   margin: 2rem 0.5rem auto 0.5rem;
+   text-align: center;
+   padding: 0.2rem;
+   overflow: auto;
+}
+
+.bookAuthor{
+   background-color: white;
+   font-family: "Georgia";
+   margin: 0.5rem;
+   text-align: center;
+   padding:0.1rem;
+   overflow: auto;
+}
+button.addBook{
+   height: 18.75rem;
+   width:12.5rem;
+}
+
+.form{
+   display: flex;
+   flex-direction: column;
+}
+
+.form div{
+   display: flex;
+   justify-content: center;
+   gap:1rem;
+}
+
+dialog::backdrop{
+   background-color: rgba(0,0,0,0.5);
+}
+label{
+   margin: 1rem auto 1rem 1rem;
+   font-size: 1rem;
+   font-family: "Verdana";
+}
+input{
+   height:1.2rem;
+   margin-top:1rem;
+   margin-bottom: 0.8rem;
+   font-family: "Verdana";   
+}
+button.dialog{
+   font-family: "Verdana";
+   font-size: 1rem;
+}
